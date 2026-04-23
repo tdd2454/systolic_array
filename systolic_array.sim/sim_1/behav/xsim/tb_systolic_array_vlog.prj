@@ -1,0 +1,11 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../sources_1/pe_cell.v" \
+"../../../../sources_1/systolic_array.v" \
+"../../../../sim_1/tb_systolic_array.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

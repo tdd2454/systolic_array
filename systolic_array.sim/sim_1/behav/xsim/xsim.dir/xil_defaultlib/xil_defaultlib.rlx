@@ -1,0 +1,9 @@
+0.7
+2020.2
+May  7 2023
+15:24:31
+C:/Users/GAO/systolic_array/sim_1/tb_pe_cell.v,1774794591,verilog,,,,tb_pe_cell,,,,,,,,
+C:/Users/GAO/systolic_array/sim_1/tb_systolic_array.v,1774795124,verilog,,,,tb_systolic_array,,,,,,,,
+C:/Users/GAO/systolic_array/sources_1/pe_cell.v,1774633434,verilog,,C:/Users/GAO/systolic_array/sources_1/systolic_array.v,,pe_cell,,,,,,,,
+C:/Users/GAO/systolic_array/sources_1/systolic_array.v,1774633567,verilog,,C:/Users/GAO/systolic_array/sim_1/tb_systolic_array.v,,systolic_array,,,,,,,,
+C:/Users/GAO/systolic_array/systolic_array.sim/sim_1/behav/xsim/glbl.v,1683266558,verilog,,,,glbl,,,,,,,,
